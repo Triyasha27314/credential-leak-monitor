@@ -1,0 +1,25 @@
+# Local databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Sensitive files
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Generated scan results
+bulk_scan_results.csv
+
+# Editor files
+.vscode/
+.idea/
