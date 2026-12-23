@@ -193,14 +193,4 @@ Genuine application screenshots from the original academic project report (Figur
 
 </details>
 
-## Team contributions
-
-B.Tech CSE academic project, UPES. Contribution roles are based on the original project report.
-
-| Team member | Contribution |
-| --- | --- |
-| **Triyasha Varshney** | Testing and debugging, verification of credential search and leak detection, dashboard validation and integration testing. |
-| Gursimrat Kaur | Frontend development, dashboard and user-interface design, and result visualization. |
-| Manvi Nautiyal | Backend development, leak-detection logic, database integration, risk analysis and alert generation. |
-
 [Triyasha's GitHub profile](https://github.com/Triyasha27314)
